@@ -1,0 +1,74 @@
+/* ====== GLOBAL STYLES ====== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b3c5d; /* CUSTOM BACKGROUND COLOR */
+    color: #ffffff;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+    background-color: #1c6ea4;
+    padding: 40px;
+    text-align: center;
+}
+
+.hero h1 {
+    color: #ffd700; /* FONT COLOR */
+    font-family: "Trebuchet MS", sans-serif; /* FONT FAMILY */
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: #ffd700;
+    color: #0b3c5d;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* ====== CONTENT SECTION ====== */
+.content {
+    padding: 30px;
+    background-color: #145374;
+}
+
+.stadium-image {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* ====== LIST SECTION ====== */
+.list-section {
+    padding: 30px;
+    background-color: #1f7a8c;
+}
+
+.list-section ul {
+    list-style-type: square;
+}
+
+/* ====== VIDEO SECTION ====== */
+.video-section {
+    padding: 30px;
+    background-color: #145374;
+    text-align: center;
+}
+
+/* ====== TABLEAU SECTION ====== */
+.tableau-section {
+    padding: 30px;
+    background-color: #1c6ea4;
+}
+
+/* ====== FOOTER ====== */
+.footer {
+    background-color: #0b3c5d;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Why Football Stadiums Are Awesome</title>
+
+    <!-- Custom stylesheet from scratch -->
+    <link rel="stylesheet" href="../CSS stadiums/styles.css">
+
+    <!-- GLOBAL LINK STYLING -->
+    <style>
+        a {
+            color: #cfcfcf;               /* light grey */
+            text-decoration: underline;
+            transition: all 0.2s ease;
+        }
+
+        a:hover {
+            font-size: 1.05em;
+            color: #e5e5e5;
+        }
+
+        a:visited {
+            color: #9a9a9a;               /* darker grey after visit */
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <!-- ====== HERO SECTION ====== -->
+    <div class="hero">
+            <div class="top-links">
+        <a href="../startbootstrap-resume-gh-pages/index.html">Resume</a> |
+        <a href="#">Stadiums</a> |
+        <a href="punt-return.html">Punt Return</a>
+    </div>
+        <h1 id="top">Football Stadiums Are Awesome</h1>
+        <p>
+            The scale, noise, tradition, and energy of football stadiums make them
+            some of the most exciting venues in all of sports.
+        </p>
+    </div>
+        <!-- ====== TOP NAV LINKS ====== -->
+
+
+    <!-- ====== CONTENT SECTION ====== -->
+    <div class="content">
+        <h2>What Makes Football Stadiums So Cool?</h2>
+
+        <p>
+            Football stadiums are more than just places to watch a game. They serve as
+            cultural landmarks where traditions are built and tens of thousands of
+            fans come together for a shared experience.
+        </p>
+
+        <!-- IMAGE (NOT FROM BOOTSTRAP) -->
+        <img
+            src="../images/michigan stadium.webp"
+            alt="Michigan Stadium filled with fans"
+            class="stadium-image"
+        >
+
+        <p>
+            College football stadiums stand out for their massive size and passionate
+            fan bases. Some stadiums regularly host crowds larger than many small cities,
+            creating an atmosphere that is unmatched in sports.
+        </p>
+    </div>
+
+    <!-- ====== LIST SECTION ====== -->
+    <div class="list-section" id="stadiums-list">
+        <h2>Biggest College Football Stadiums in the United States</h2>
+
+        <!-- ORDERED LIST -->
+        <ol>
+            <li>
+                Michigan Stadium (Ann Arbor, MI)
+                <!-- UNORDERED LIST EMBEDDED -->
+                <ul>
+                    <li>Capacity: 107,601</li>
+                    <li>Nickname: The Big House</li>
+                    <li>Home of Michigan Football</li>
+                </ul>
+            </li>
+
+            <li>
+                Beaver Stadium (Penn State)
+                <ul>
+                    <li>Capacity: 106,572</li>
+                    <li>Famous for White Out games</li>
+                </ul>
+            </li>
+
+            <li>
+                Ohio Stadium (Ohio State)
+                <ul>
+                    <li>Capacity: 102,780</li>
+                    <li>Nickname: The Horseshoe</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <!-- ====== VIDEO SECTION ====== -->
+    <div class="video-section">
+        <h2>College Football Stadium Atmosphere</h2>
+
+        <!-- EMBEDDED YOUTUBE VIDEO -->
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/6QhsxkTEVUg"
+            title="College Football Stadium Atmosphere"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- ====== TABLEAU EXPLANATION + VIZ ====== -->
+    <div class="tableau-section">
+        <h2>College Football Stadium Size and Attendance</h2>
+
+        <!-- EXPLANATION ABOVE TABLEAU -->
+        <p>
+            Here is a visual of the college football attendance around the country.
+        </p>
+
+        <!-- LIVE INTERACTIVE TABLEAU EMBED -->
+        <div class="tableauPlaceholder" id="vizCollegeAttendance">
+            <object class="tableauViz" width="100%" height="500" style="display:none;">
+                <param name="host_url" value="https://public.tableau.com/" />
+                <param name="embed_code_version" value="3" />
+                <param name="site_root" value="" />
+                <param name="name" value="CollegeFootballAttendanceandFillRateAnalysis_17315323594120/CollegeFootball" />
+                <param name="tabs" value="no" />
+                <param name="toolbar" value="yes" />
+            </object>
+        </div>
+
+        <script type="text/javascript">
+            var divElement = document.getElementById("vizCollegeAttendance");
+            var vizElement = divElement.getElementsByTagName("object")[0];
+            vizElement.style.display = "block";
+            var scriptElement = document.createElement("script");
+            scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+        </script>
+    </div>
+
+    <!-- ====== FOOTER ====== -->
+    <div class="footer">
+        <p><a href="#top">Back to top</a></p>
+    </div>
+
+</body>
+</html>
